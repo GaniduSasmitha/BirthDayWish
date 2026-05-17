@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Happy Birthday My Love</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+    <div id="sparkle-container"></div>
+    <div id="hearts-container"></div>
+    <div class="vignette"></div>
+
+    <div id="main-scroll-container">
+        <!-- Slideshow Container -->
+        <div id="slideshow-wrapper">
+            <div id="slideshow-container"></div>
+            <div id="click-hint" class="click-hint">Tap anywhere to continue...</div>
+        </div>
+
+        <!-- Album Section -->
+        <section id="album-section" class="album-section">
+            <h2 class="album-title glowing-text-poppins">Our Memories 📸</h2>
+            <div class="album-grid">
+                <div class="album-item fade-in-element">
+                    <img class="album-photo" src="images/photo10.jpg" onerror="this.onerror=null; this.src='https://picsum.photos/seed/memory1/400/500';" alt="Memory 1">
+                    <p class="album-caption">Our moment 💕</p>
+                </div>
+                <div class="album-item fade-in-element">
+                    <img class="album-photo" src="images/photo9.jpg" onerror="this.onerror=null; this.src='https://picsum.photos/seed/memory2/400/500';" alt="Memory 2">
+                    <p class="album-caption">My favorite day 🌸</p>
+                </div>
+                <div class="album-item fade-in-element">
+                    <img class="album-photo" src="images/photo3.jpg" onerror="this.onerror=null; this.src='https://picsum.photos/seed/memory3/400/500';" alt="Memory 3">
+                    <p class="album-caption">You & me 🌙</p>
+                </div>
+                <div class="album-item fade-in-element">
+                    <img class="album-photo" src="images/photo8.jpg" onerror="this.onerror=null; this.src='https://picsum.photos/seed/memory5/400/500';" alt="Memory 5">
+                    <p class="album-caption">Endless love ✨</p>
+                </div>
+                <div class="album-item fade-in-element">
+                    <img class="album-photo" src="images/photo2.jpg" onerror="this.onerror=null; this.src='https://picsum.photos/seed/memory6/400/500';" alt="Memory 6">
+                    <p class="album-caption">Sweet memories 🌟</p>
+                </div>
+                <div class="album-item fade-in-element">
+                    <img class="album-photo" src="images/photo1.jpg" onerror="this.onerror=null; this.src='https://picsum.photos/seed/memory4/400/500';" alt="Memory 4">
+                    <p class="album-caption">Always & forever 💖</p>
+                </div>
+            </div>
+            <p class="album-footer fade-in-element">Every picture tells the story of us 💕</p>
+            <button id="restart-btn" class="restart-btn fade-in-element">💖 Back to Beginning</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
